@@ -2,6 +2,10 @@
 
 This project is designed to summarize emails using a custom IMAP client to connect to the user's email inbox and retrieve relevant messages based on specified criteria.
 
+<a href="https://glama.ai/mcp/servers/@Karopatu/email-management-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@Karopatu/email-management-mcp/badge" alt="Email Management Server MCP server" />
+</a>
+
 ## Features
 - Connects to an IMAP server to fetch emails.
 - Can filter emails by:
